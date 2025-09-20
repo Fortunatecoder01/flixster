@@ -1,0 +1,9 @@
+<resources>
+    <style name="Theme.Flixster" parent="Theme.MaterialComponents.DayNight.DarkActionBar">
+        <item name="colorPrimary">#B71C1C</item>
+        <item name="colorOnPrimary">#FFFFFF</item>
+        <item name="android:statusBarColor">#8E1515</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowBackground">#FFFDD0</item>
+    </style>
+</resources>
